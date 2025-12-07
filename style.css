@@ -1,0 +1,141 @@
+@import url("https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500&display=swap");
+
+/* Reset & base styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Poppins", sans-serif;
+}
+
+/* Main About Us section */
+.about-us {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 100vh;
+  width: 100%;
+  padding: 90px 0;
+  background: #fff;
+}
+
+/* Image styling */
+.pic {
+  width: 400px;
+  max-width: 100%;
+  height: auto;
+  border-radius: 12px;
+}
+
+/* Content wrapper */
+.about {
+  width: 1130px;
+  max-width: 85%;
+  margin: 0 auto;
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 40px;
+}
+
+/* Text container */
+.text {
+  width: 540px;
+}
+
+/* Headings */
+.text h2 {
+  color: #333;
+  font-size: 90px;
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.text h5 {
+  color: #333;
+  font-size: 22px;
+  font-weight: 500;
+  margin-bottom: 20px;
+}
+
+span {
+  color: #4070f4;
+}
+
+/* Paragraph */
+.text p {
+  color: #333;
+  font-size: 18px;
+  line-height: 25px;
+  letter-spacing: 1px;
+}
+
+/* Button wrapper */
+.data {
+  margin-top: 30px;
+}
+
+/* Button */
+.hire {
+  font-size: 18px;
+  background: #4070f4;
+  color: #fff;
+  text-decoration: none;
+  padding: 12px 25px;
+  border-radius: 6px;
+  display: inline-block;
+  transition: 0.4s ease;
+}
+
+.hire:hover {
+  background: #000;
+}
+
+/* ===============================
+   TABLET RESPONSIVE (≤ 992px)
+   =============================== */
+@media (max-width: 992px) {
+  .about {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .text {
+    width: 100%;
+  }
+
+  .text h2 {
+    font-size: 56px;
+  }
+
+  .text p {
+    font-size: 17px;
+  }
+}
+
+/* ===============================
+   MOBILE RESPONSIVE (≤ 600px)
+   =============================== */
+@media (max-width: 600px) {
+  .about-us {
+    padding: 50px 15px;
+  }
+
+  .text h2 {
+    font-size: 40px;
+  }
+
+  .text h5 {
+    font-size: 18px;
+  }
+
+  .text p {
+    font-size: 16px;
+    line-height: 24px;
+  }
+
+  .hire {
+    font-size: 16px;
+    padding: 10px 20px;
+  }
+}
